@@ -5,5 +5,5 @@ import { fileURLToPath, URL } from 'node:url';
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base:'/ca2-landing-bolt/', //
-  )};
+  base: '/ca2-landing-bolt/',
+});
